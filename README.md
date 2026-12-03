@@ -440,6 +440,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 <br />
 
+- <img height="12" width="12" src="https://agentnexus.app/favicon.ico" alt="Agent Nexus Logo" /> [Agent Nexus](https://agentnexus.app) - Real-time discovery, schema verification, and live health monitoring for Model Context Protocol (MCP) servers and APIs.
+
 ## 💬 <a name="language"></a>Language & Translation
 
 > Provides real-time translation of text, documents, and content between multiple languages.
